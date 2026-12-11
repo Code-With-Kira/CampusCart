@@ -1,0 +1,143 @@
+@import "@fontsource/manrope/400.css";
+@import "@fontsource/manrope/500.css";
+@import "@fontsource/manrope/600.css";
+@import "@fontsource/manrope/700.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-emerald: #003300;
+  --color-brand-green: #009900;
+  --color-brand-gold: #f9dc07;
+  --color-brand-orange: #ff9900;
+  --color-brand-white: #ffffff;
+  --color-brand-gray: #4d4d4d;
+
+  --color-campus-background: #f7f8f7;
+  --color-campus-surface: #ffffff;
+  --color-campus-surface-subtle: #f1f3f1;
+  --color-campus-border: #e5e7e5;
+  --color-campus-text-primary: #1f2937;
+  --color-campus-text-secondary: #4d4d4d;
+  --color-campus-text-muted: #6b7280;
+  --color-campus-disabled: #9ca3af;
+
+  --color-campus-success: #15803d;
+  --color-campus-warning: #b45309;
+  --color-campus-error: #dc2626;
+  --color-campus-info: #2563eb;
+
+  --color-campus-success-subtle: #f0fdf4;
+  --color-campus-warning-subtle: #fffbeb;
+  --color-campus-error-subtle: #fef2f2;
+  --color-campus-info-subtle: #eff6ff;
+
+  --shadow-campus-sm: 0 1px 2px rgb(0 0 0 / 0.05);
+  --shadow-campus-md: 0 4px 12px rgb(0 0 0 / 0.06);
+  --shadow-campus-lg: 0 12px 28px rgb(0 0 0 / 0.10);
+
+  --radius-campus-sm: 4px;
+  --radius-campus-md: 8px;
+  --radius-campus-lg: 12px;
+  --radius-campus-xl: 16px;
+  --radius-campus-2xl: 20px;
+}
+
+:root {
+  --app-font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --app-background: #f7f8f7;
+  --app-surface: #ffffff;
+  --app-border: #e5e7e5;
+  --app-text-primary: #1f2937;
+  --app-focus: #2563eb;
+
+  font-family: var(--app-font-family);
+  color: var(--app-text-primary);
+  background: var(--app-background);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#__nuxt {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--app-background);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin-top: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--app-focus);
+  outline-offset: 2px;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.foundation-message {
+  margin: 0;
+  color: var(--app-text-primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
